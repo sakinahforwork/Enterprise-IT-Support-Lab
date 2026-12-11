@@ -26,7 +26,8 @@ The purpose of troubleshooting is to identify the actual cause of the problem an
 
 ## Troubleshoot Time!
 
-In this lab, I'm using the CompTIA-style troubleshooting methodology to investigate and resolve a slow computer issue.
+In this lab, I am using the CompTIA-style troubleshooting methodology to investigate and resolve a slow computer issue.
+Disclaimer: All screenshots are from my own PC. This is just a simulated exercise and is not based on a real-world scenario.
 
 ### Lab Environment
 
@@ -151,6 +152,16 @@ Things to investigate:
 
 **Important:** High utilization does not automatically mean something is wrong. Some applications legitimately require significant resources. Investigate which process is responsible and whether the usage is expected.
 
+
+<img width="800" height="499" alt="1 Task-manager-processes-window-top-five-overuse-resources" src="https://github.com/user-attachments/assets/7ba28d03-6aa1-4134-b444-0bdfc50cb94d" />
+
+
+<img width="800" height="500" alt="2 Check-total-RAM-consumption" src="https://github.com/user-attachments/assets/43419614-d3b3-46af-9b67-fafeda583233" />
+
+
+
+
+
 #### 4.2 Check Background and Startup Applications
 
 **Tool: Task Manager**
@@ -168,6 +179,14 @@ Steps:
 Reducing unnecessary startup applications can improve Windows boot time and reduce background resource consumption.
 
 Do not disable security software, essential system components or business-critical applications without authorization.
+
+
+
+<img width="805" height="500" alt="3 Start-up-app" src="https://github.com/user-attachments/assets/d4b1f993-b74c-4eef-a3c4-78e7d8517fc7" />
+
+
+
+
 
 #### 4.3 Check Available Disk Space
 
@@ -194,6 +213,19 @@ The system drive should have sufficient free space for Windows operations, tempo
 
 If the drive is almost full, investigate unnecessary files and temporary data before performing cleanup.
 
+
+This is a File Explorer
+---
+<img width="695" height="437" alt="12 File-explorer" src="https://github.com/user-attachments/assets/a0be1dd4-17fd-49c2-bcc8-bef6317e80b6" />
+
+
+
+This is a Get-Volume command
+---
+<img width="491" height="265" alt="13 Get-Volume" src="https://github.com/user-attachments/assets/60d06b60-988e-4b2b-a213-63bd115d6350" />
+
+
+
 #### 4.4 Check Resource Usage in More Detail
 
 **Tool: Resource Monitor**
@@ -212,6 +244,12 @@ resmon
 5. Identify processes responsible for excessive resource consumption.
 
 Resource Monitor provides more detailed information than Task Manager and can help narrow down which processes are affecting system performance.
+
+
+<img width="959" height="478" alt="6 Resource-monitor" src="https://github.com/user-attachments/assets/1b00a31c-d29c-447c-9074-0673bcee4427" />
+
+
+
 
 #### 4.5 Check Windows Event Logs
 
@@ -242,6 +280,11 @@ eventvwr.msc
 
 Do not assume every warning or error is related to the performance issue. Correlate the event timestamps with the user's reported symptoms.
 
+
+<img width="959" height="505" alt="7 Event-viewer" src="https://github.com/user-attachments/assets/1156dade-579e-4571-84ed-1f14179c4938" />
+
+
+
 #### 4.6 Check System File Integrity
 
 If there are indications of Windows system file corruption, use System File Checker.
@@ -256,6 +299,12 @@ sfc /scannow
 
 This scans protected Windows system files and attempts to repair corrupted files.
 
+.
+
+<img width="548" height="256" alt="10 scan-system-file-integrity-3-no-violation" src="https://github.com/user-attachments/assets/ed27aaab-159a-407f-b695-85697dbfe752" />
+
+
+
 If SFC reports that it cannot repair some files, run DISM:
 
 ```cmd
@@ -265,6 +314,8 @@ DISM /Online /Cleanup-Image /RestoreHealth
 After DISM completes, run SFC again.
 
 **Note:** These commands should be used when system file corruption is suspected, not as an automatic first step for every slow computer issue.
+
+
 
 #### 4.7 Check for Malware
 
@@ -283,6 +334,13 @@ Steps:
 If malware is detected, follow the organization's security incident response procedure.
 
 Do not simply delete suspicious files manually.
+
+
+
+<img width="604" height="476" alt="14 Security" src="https://github.com/user-attachments/assets/9d9ffca8-65d1-47fa-b289-b86bbeaabc79" />
+
+
+
 
 ---
 
