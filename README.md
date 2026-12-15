@@ -14,3 +14,5 @@ These scenarios are developed based on the knowledge and skills I have gained th
 
 The purpose of this repository is to strengthen my practical troubleshooting skills, deepen my understanding of IT support operations, and build hands-on experience in preparation for an IT Support role.
 
+
+## PLEASE CHOOSE THE PROJECT FILE FROM THE LIST ##
