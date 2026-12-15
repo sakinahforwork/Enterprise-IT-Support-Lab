@@ -16,3 +16,4 @@ The purpose of this repository is to strengthen my practical troubleshooting ski
 
 
 ## PLEASE CHOOSE THE PROJECT FILE FROM THE LIST ##
+1. [Slow Computer Troubleshooting Process](Slow-Computer-Troubleshooting.md)
